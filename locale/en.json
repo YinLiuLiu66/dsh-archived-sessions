@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Archived sessions",
+    "description": "Open Archived sessions in the left sidebar to see how much space archived sessions occupy. Select sessions and choose Delete selected to permanently remove session logs, projection caches, and rewind snapshots, and clear archive, pin, and workspace references. Only inactive archived JSONL sessions can be deleted. Shared attachments are not deleted. Disabling the plugin hides the entry and leaves existing data untouched."
+  }
+}

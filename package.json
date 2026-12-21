@@ -1,0 +1,61 @@
+{
+  "name": "dsh-archived-sessions-plugin",
+  "version": "0.1.0",
+  "description": "Manage and permanently delete archived DSH sessions from a left-sidebar panel.",
+  "license": "MIT",
+  "author": "YinLiuLiu66",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "sessions",
+    "archive"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YinLiuLiu66/dsh-archived-sessions.git"
+  },
+  "homepage": "https://github.com/YinLiuLiu66/dsh-archived-sessions#readme",
+  "bugs": {
+    "url": "https://github.com/YinLiuLiu66/dsh-archived-sessions/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
