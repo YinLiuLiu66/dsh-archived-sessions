@@ -1,6 +1,6 @@
 {
   "name": "dsh-archived-sessions-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Manage and permanently delete archived DSH sessions from a left-sidebar panel.",
   "license": "MIT",
   "author": "YinLiuLiu66",
