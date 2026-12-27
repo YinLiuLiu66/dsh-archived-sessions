@@ -48,4 +48,4 @@ DSH 允许归档会话，但不保证卸载仍然加载在内存里的 Agent。�
 
 ## 兼容性
 
-针对 DSH `0.3.0-rc.4` 开发。`engines.dsh` 限定在 `^0.3.0-rc.4`。删除依赖会话存储的 JSONL 目录布局（`session<.vN>.jsonl<.zstd>` 加上 `session.lock`）以及 rewind 插件的快照目录约定；升级 DSH 后需要重新验证。
+针对 DSH `0.4.0-rc.1` 开发。`engines.dsh` 限定在 `^0.4.0-rc.1`。删除依赖会话存储的 JSONL 目录布局（`session<.vN>.jsonl<.zstd>` 加上 `session.lock`）以及 rewind 插件的快照目录约定；升级 DSH 后需要重新验证。

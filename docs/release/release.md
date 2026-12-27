@@ -49,7 +49,7 @@ npm dist-tag 由版本号推导：稳定版进 `latest`；预发布按预发布�
 
 ## DSH 兼容性
 
-`engines.dsh` 是 DSH 的准入范围（当前为 `^0.3.0-rc.4`，对应 DSH 0.3.x）。要换 DSH 版本线时，同步改 `engines.dsh`，并在对应 DSH 版本上跑 `npm test`。
+`engines.dsh` 是 DSH 的准入范围（当前为 `^0.4.0-rc.1`，对应 DSH 0.4.x）。要换 DSH 版本线时，同步改 `engines.dsh`，并在对应 DSH 版本上跑 `npm test`。
 
 ## 发布前本地检查
 
