@@ -31,10 +31,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      # No registry-url here: setup-node would write .npmrc with a placeholder
+      # NODE_AUTH_TOKEN that shadows npm's OIDC trusted-publishing exchange.
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
-          registry-url: 'https://registry.npmjs.org'
 
       - name: Verify npm >= 11.5.1
         run: |
@@ -93,6 +94,8 @@ jobs:
 
       - name: Publish to npm via OIDC
         if: steps.check.outputs.already_published == 'false'
+        env:
+          NODE_AUTH_TOKEN: ''
         run: npm publish --provenance --access public --tag "${{ steps.dist.outputs.tag }}"
 
       - name: Create GitHub Release (if missing)
